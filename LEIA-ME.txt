@@ -1,0 +1,7 @@
+Como gerar o APK (sem instalar nada):
+1. Crie uma conta em github.com e um repositório novo.
+2. Envie TODO o conteúdo desta pasta, incluindo a pasta .github (de preferência pelo computador).
+3. Abra a aba Actions, escolha "APK" e espere terminar.
+4. Baixe "mexe-mexe-apk", descompacte e instale o app-debug.apk no celular
+   (permita instalar de fontes desconhecidas).
+Com Android Studio: abra a pasta e use Build > Build APK.
